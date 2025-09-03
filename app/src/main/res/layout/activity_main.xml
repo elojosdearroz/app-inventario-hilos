@@ -1,0 +1,214 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/home_background"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="20dp"
+        android:gravity="center">
+
+        <ImageView
+            android:id="@+id/ivCuerpo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            app:srcCompat="@drawable/cuerpo" />
+
+        <ImageView
+            android:id="@+id/ivCasco"
+            android:layout_width="wrap_content"
+            android:layout_height="120dp"
+            android:layout_gravity="center_horizontal"
+            android:scrollX="-4dp"
+            android:visibility="invisible"
+            app:srcCompat="@drawable/casco" />
+
+        <ImageView
+            android:id="@+id/ivPecho"
+            android:layout_width="wrap_content"
+            android:layout_height="145dp"
+            android:layout_marginTop="71dp"
+            android:scrollX="-5dp"
+            android:visibility="invisible"
+            app:srcCompat="@drawable/pecho" />
+
+        <ImageView
+            android:id="@+id/ivGuantes"
+            android:layout_width="wrap_content"
+            android:layout_height="104dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="10dp"
+            android:scrollX="-2dp"
+            android:visibility="invisible"
+            app:srcCompat="@drawable/guantes" />
+
+        <ImageView
+            android:id="@+id/ivPantalon"
+            android:layout_width="wrap_content"
+            android:layout_height="210dp"
+            android:layout_gravity="bottom"
+            android:layout_marginBottom="30dp"
+            android:scrollX="-20dp"
+            android:visibility="invisible"
+            app:srcCompat="@drawable/pantalon" />
+
+        <ImageView
+            android:id="@+id/ivBotas"
+            android:layout_width="wrap_content"
+            android:layout_height="110dp"
+            android:layout_gravity="bottom"
+            android:scrollX="-63dp"
+            android:visibility="invisible"
+            app:srcCompat="@drawable/botas" />
+
+    </FrameLayout>
+
+    <!-- BOTONES -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:background="#581A27">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:orientation="horizontal"
+            android:layout_marginBottom="10dp">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnCasco"
+                android:layout_width="200dp"
+                android:layout_marginEnd="100dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:text="CASCO"
+                android:background="@drawable/btn_custom"/>
+
+            <ProgressBar
+                android:id="@+id/prbCasco"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:indeterminate="false"
+                android:max="100"
+                android:progress="0"
+                android:progressDrawable="@drawable/progress_bar"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:orientation="horizontal"
+            android:layout_marginBottom="10dp">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnPecho"
+                android:layout_width="200dp"
+                android:layout_marginEnd="100dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:text="ARMADURA"
+                android:background="@drawable/btn_custom"/>
+
+            <ProgressBar
+                android:id="@+id/prbPecho"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:indeterminate="false"
+                android:max="100"
+                android:progress="0"
+                android:progressDrawable="@drawable/progress_bar"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:orientation="horizontal"
+            android:layout_marginBottom="10dp">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnGuantes"
+                android:layout_width="200dp"
+                android:layout_marginEnd="100dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:text="GUANTES"
+                android:background="@drawable/btn_custom"/>
+
+            <ProgressBar
+                android:id="@+id/prbGuantes"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:indeterminate="false"
+                android:max="100"
+                android:progress="0"
+                android:progressDrawable="@drawable/progress_bar"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:orientation="horizontal"
+            android:layout_marginBottom="10dp">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnPantalon"
+                android:layout_width="200dp"
+                android:layout_marginEnd="100dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:text="PANTALON"
+                android:background="@drawable/btn_custom"/>
+
+            <ProgressBar
+                android:id="@+id/prbPantalon"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:indeterminate="false"
+                android:max="100"
+                android:progress="0"
+                android:progressDrawable="@drawable/progress_bar"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:orientation="horizontal"
+            android:layout_marginBottom="10dp">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnBotas"
+                android:layout_width="200dp"
+                android:layout_marginEnd="100dp"
+                android:layout_height="40dp"
+                android:layout_weight="1"
+                android:text="BOTAS"
+                android:background="@drawable/btn_custom"/>
+
+            <ProgressBar
+                android:id="@+id/prbBotas"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:indeterminate="false"
+                android:max="100"
+                android:progress="0"
+                android:progressDrawable="@drawable/progress_bar"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
